@@ -133,12 +133,12 @@
       "images/top100_910/product_top052.webp"
     ],
     "inventory": {
-      "beijing": 632,
+      "beijing": 626,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 7,
-      "total": 639
+      "total": 633
     }
   },
   {
@@ -249,12 +249,12 @@
       "180_3.webp"
     ],
     "inventory": {
-      "beijing": 495,
+      "beijing": 348,
       "kunshan": 2,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 500
+      "total": 353
     }
   },
   {
@@ -1520,12 +1520,12 @@
       "191_3.webp"
     ],
     "inventory": {
-      "beijing": 250,
+      "beijing": 249,
       "kunshan": 243,
       "dongguan": 400,
       "chengdu": 0,
       "xiaoku": 2,
-      "total": 895
+      "total": 894
     }
   },
   {
@@ -1812,12 +1812,12 @@
       "182_3.webp"
     ],
     "inventory": {
-      "beijing": 622,
+      "beijing": 621,
       "kunshan": 107,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 729
+      "total": 728
     }
   },
   {
@@ -1872,12 +1872,12 @@
       "images/top100_910/product_top006.webp"
     ],
     "inventory": {
-      "beijing": 160,
-      "kunshan": 87,
+      "beijing": 148,
+      "kunshan": 47,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 250
+      "total": 198
     }
   },
   {
@@ -1957,12 +1957,12 @@
       "images/top100_910/product_top022.webp"
     ],
     "inventory": {
-      "beijing": 137,
+      "beijing": 27,
       "kunshan": 107,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 25,
-      "total": 269
+      "total": 159
     }
   },
   {
@@ -2487,11 +2487,11 @@
     ],
     "inventory": {
       "beijing": 0,
-      "kunshan": 1710,
+      "kunshan": 1709,
       "dongguan": 1205,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2915
+      "total": 2914
     }
   },
   {
@@ -2514,12 +2514,12 @@
       "images/top100_910/product_top086.webp"
     ],
     "inventory": {
-      "beijing": 126,
+      "beijing": 114,
       "kunshan": 1877,
       "dongguan": 1133,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 3136
+      "total": 3124
     }
   },
   {
@@ -2684,12 +2684,12 @@
       "91_2.webp"
     ],
     "inventory": {
-      "beijing": 7626,
+      "beijing": 7614,
       "kunshan": 40,
       "dongguan": 8,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 7677
+      "total": 7665
     }
   },
   {
@@ -4971,12 +4971,12 @@
       "125_5.webp"
     ],
     "inventory": {
-      "beijing": 371,
+      "beijing": 370,
       "kunshan": 272,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 380,
-      "total": 1023
+      "total": 1022
     }
   },
   {
@@ -5061,11 +5061,11 @@
     ],
     "inventory": {
       "beijing": 0,
-      "kunshan": 10,
+      "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 10
+      "total": 0
     }
   },
   {
@@ -5121,12 +5121,12 @@
       "193_1.webp"
     ],
     "inventory": {
-      "beijing": 1102,
+      "beijing": 1100,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1102
+      "total": 1100
     }
   },
   {
@@ -5216,11 +5216,11 @@
     ],
     "inventory": {
       "beijing": 1,
-      "kunshan": 167,
+      "kunshan": 165,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 168
+      "total": 166
     }
   },
   {
@@ -5865,12 +5865,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 19,
+      "beijing": 21,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 19
+      "total": 21
     }
   },
   {
@@ -5895,12 +5895,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 3,
+      "beijing": 15,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 3
+      "total": 15
     }
   },
   {
@@ -5925,12 +5925,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 1,
+      "beijing": 8,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1
+      "total": 8
     }
   },
   {
@@ -5955,12 +5955,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 2,
+      "beijing": 10,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2
+      "total": 10
     }
   },
   {
@@ -6015,12 +6015,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 0,
+      "beijing": 28,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 0
+      "total": 28
     }
   },
   {
@@ -6045,12 +6045,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 0,
+      "beijing": 15,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 0
+      "total": 15
     }
   },
   {
@@ -6105,12 +6105,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 2,
+      "beijing": 5,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2
+      "total": 5
     }
   },
   {
@@ -6285,12 +6285,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 4,
+      "beijing": 21,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 4
+      "total": 21
     }
   },
   {
@@ -6315,12 +6315,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 13,
+      "beijing": 40,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 13
+      "total": 40
     }
   },
   {
@@ -6345,12 +6345,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 5,
+      "beijing": 42,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 5
+      "total": 42
     }
   },
   {
@@ -6375,12 +6375,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 1,
+      "beijing": 30,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1
+      "total": 30
     }
   },
   {
@@ -6405,12 +6405,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 2,
+      "beijing": 19,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2
+      "total": 19
     }
   },
   {
@@ -6435,12 +6435,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 0,
+      "beijing": 21,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 0
+      "total": 21
     }
   },
   {
@@ -6465,12 +6465,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 0,
+      "beijing": 39,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 0
+      "total": 39
     }
   },
   {
@@ -6495,12 +6495,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 0,
+      "beijing": 29,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 0
+      "total": 29
     }
   },
   {
@@ -6525,12 +6525,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 2,
+      "beijing": 48,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2
+      "total": 48
     }
   },
   {
@@ -6555,12 +6555,12 @@
       "63_3.webp"
     ],
     "inventory": {
-      "beijing": 0,
+      "beijing": 22,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 0
+      "total": 22
     }
   },
   {
@@ -8582,12 +8582,12 @@
       "images/top100_910/product_top113.webp"
     ],
     "inventory": {
-      "beijing": 217,
+      "beijing": 207,
       "kunshan": 2140,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 5,
-      "total": 2362
+      "total": 2352
     }
   },
   {
@@ -10703,12 +10703,12 @@
       "152_3.webp"
     ],
     "inventory": {
-      "beijing": 111,
+      "beijing": 110,
       "kunshan": 1355,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 4,
-      "total": 1470
+      "total": 1469
     }
   },
   {
@@ -11161,12 +11161,12 @@
       "153_3.webp"
     ],
     "inventory": {
-      "beijing": 394,
+      "beijing": 391,
       "kunshan": 407,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 2,
-      "total": 803
+      "total": 800
     }
   },
   {
@@ -11248,12 +11248,12 @@
       "images/top100_910/product_top063.webp"
     ],
     "inventory": {
-      "beijing": 168,
+      "beijing": 164,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 5,
-      "total": 173
+      "total": 169
     }
   },
   {
@@ -11333,12 +11333,12 @@
       "images/top100_910/product_top012.webp"
     ],
     "inventory": {
-      "beijing": 944,
+      "beijing": 934,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 29,
-      "total": 973
+      "total": 963
     }
   },
   {
@@ -11417,12 +11417,12 @@
       "images/top100_910/product_top011.webp"
     ],
     "inventory": {
-      "beijing": 4,
+      "beijing": 3,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 29,
-      "total": 33
+      "total": 32
     }
   },
   {
@@ -12382,11 +12382,11 @@
     ],
     "inventory": {
       "beijing": 0,
-      "kunshan": 177,
+      "kunshan": 167,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 177
+      "total": 167
     }
   },
   {
@@ -12409,12 +12409,12 @@
       "images/top100_910/product_top075.webp"
     ],
     "inventory": {
-      "beijing": 924,
+      "beijing": 921,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 20,
-      "total": 944
+      "total": 941
     }
   },
   {
@@ -12523,12 +12523,12 @@
       "images/top100_910/product_top017.webp"
     ],
     "inventory": {
-      "beijing": 1700,
+      "beijing": 1689,
       "kunshan": 4,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1704
+      "total": 1693
     }
   },
   {
@@ -12637,12 +12637,12 @@
       "images/top100_910/product_top084.webp"
     ],
     "inventory": {
-      "beijing": 1259,
+      "beijing": 1256,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1259
+      "total": 1256
     }
   },
   {
@@ -12666,12 +12666,12 @@
       "111_2.webp"
     ],
     "inventory": {
-      "beijing": 1517,
+      "beijing": 1514,
       "kunshan": 184,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1701
+      "total": 1698
     }
   },
   {
@@ -12725,12 +12725,12 @@
       "110_4.webp"
     ],
     "inventory": {
-      "beijing": 798,
+      "beijing": 793,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 798
+      "total": 793
     }
   },
   {
@@ -12754,12 +12754,12 @@
       "115_2.webp"
     ],
     "inventory": {
-      "beijing": 3728,
+      "beijing": 3727,
       "kunshan": 376,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 4104
+      "total": 4103
     }
   },
   {
@@ -12782,12 +12782,12 @@
       "images/top100_910/product_top083.webp"
     ],
     "inventory": {
-      "beijing": 1237,
+      "beijing": 1224,
       "kunshan": 661,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1898
+      "total": 1885
     }
   },
   {
@@ -12812,12 +12812,12 @@
       "104_3.webp"
     ],
     "inventory": {
-      "beijing": 1774,
+      "beijing": 1773,
       "kunshan": 1375,
       "dongguan": 25,
       "chengdu": 0,
       "xiaoku": 4,
-      "total": 3178
+      "total": 3177
     }
   },
   {
@@ -13329,12 +13329,12 @@
       "62_3.webp"
     ],
     "inventory": {
-      "beijing": 14,
+      "beijing": 0,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 14
+      "total": 0
     }
   },
   {
@@ -13359,12 +13359,12 @@
       "62_3.webp"
     ],
     "inventory": {
-      "beijing": 26,
+      "beijing": 0,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 26
+      "total": 0
     }
   },
   {
@@ -13389,12 +13389,12 @@
       "62_3.webp"
     ],
     "inventory": {
-      "beijing": 23,
+      "beijing": 0,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 23
+      "total": 0
     }
   },
   {
@@ -13419,12 +13419,12 @@
       "62_3.webp"
     ],
     "inventory": {
-      "beijing": 22,
+      "beijing": 0,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 22
+      "total": 0
     }
   },
   {
@@ -13449,12 +13449,12 @@
       "62_3.webp"
     ],
     "inventory": {
-      "beijing": 11,
+      "beijing": 0,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 11
+      "total": 0
     }
   },
   {
@@ -13535,12 +13535,12 @@
       "197_3.webp"
     ],
     "inventory": {
-      "beijing": 381,
+      "beijing": 356,
       "kunshan": 3,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 384
+      "total": 359
     }
   },
   {
@@ -13627,12 +13627,12 @@
       "images/top100_910/product_top043.webp"
     ],
     "inventory": {
-      "beijing": 140,
+      "beijing": 73,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 140
+      "total": 73
     }
   },
   {
@@ -13655,12 +13655,12 @@
       "images/top100_910/product_top044.webp"
     ],
     "inventory": {
-      "beijing": 15,
+      "beijing": 5,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 15
+      "total": 5
     }
   },
   {
@@ -13683,12 +13683,12 @@
       "images/top100_910/product_top038.webp"
     ],
     "inventory": {
-      "beijing": 176,
+      "beijing": 121,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 176
+      "total": 121
     }
   },
   {
@@ -13739,12 +13739,12 @@
       "images/top100_910/product_top062.webp"
     ],
     "inventory": {
-      "beijing": 160,
+      "beijing": 157,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 2,
-      "total": 162
+      "total": 159
     }
   },
   {
@@ -13821,12 +13821,12 @@
       "images/top100_910/product_top025.webp"
     ],
     "inventory": {
-      "beijing": 35,
-      "kunshan": 546,
+      "beijing": 4,
+      "kunshan": 433,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 24,
-      "total": 605
+      "total": 461
     }
   },
   {
@@ -13849,12 +13849,12 @@
       "images/top100_910/product_top023.webp"
     ],
     "inventory": {
-      "beijing": 240,
-      "kunshan": 111,
+      "beijing": 161,
+      "kunshan": 101,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 19,
-      "total": 370
+      "total": 281
     }
   },
   {
@@ -13878,11 +13878,11 @@
     ],
     "inventory": {
       "beijing": 95,
-      "kunshan": 239,
+      "kunshan": 195,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 334
+      "total": 290
     }
   },
   {
@@ -13905,12 +13905,12 @@
       "images/top100_910/product_top007.webp"
     ],
     "inventory": {
-      "beijing": 0,
-      "kunshan": 1000,
+      "beijing": 1000,
+      "kunshan": 750,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1000
+      "total": 1750
     }
   },
   {
@@ -14269,11 +14269,11 @@
     ],
     "inventory": {
       "beijing": 12,
-      "kunshan": 386,
+      "kunshan": 376,
       "dongguan": 53,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 454
+      "total": 444
     }
   },
   {
@@ -14325,11 +14325,11 @@
     ],
     "inventory": {
       "beijing": 66,
-      "kunshan": 139,
+      "kunshan": 134,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 1,
-      "total": 206
+      "total": 201
     }
   },
   {
@@ -14352,12 +14352,12 @@
       "images/top100_910/product_top077.webp"
     ],
     "inventory": {
-      "beijing": 428,
+      "beijing": 375,
       "kunshan": 99,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 4,
-      "total": 531
+      "total": 478
     }
   },
   {
@@ -14380,12 +14380,12 @@
       "images/top100_910/product_top092.webp"
     ],
     "inventory": {
-      "beijing": 8,
+      "beijing": 7,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 9,
-      "total": 17
+      "total": 16
     }
   },
   {
@@ -14437,12 +14437,12 @@
       "images/top100_910/product_top029.webp"
     ],
     "inventory": {
-      "beijing": 722,
+      "beijing": 718,
       "kunshan": 652,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 1377
+      "total": 1373
     }
   },
   {
@@ -14465,12 +14465,12 @@
       "images/top100_910/product_top056.webp"
     ],
     "inventory": {
-      "beijing": 310,
+      "beijing": 300,
       "kunshan": 438,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 751
+      "total": 741
     }
   },
   {
@@ -14673,12 +14673,12 @@
       "208_3.webp"
     ],
     "inventory": {
-      "beijing": 78,
+      "beijing": 75,
       "kunshan": 15,
       "dongguan": 387,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 483
+      "total": 480
     }
   },
   {
@@ -14876,12 +14876,12 @@
       "images/top100_910/product_top061.webp"
     ],
     "inventory": {
-      "beijing": 89,
+      "beijing": 64,
       "kunshan": 1,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 90
+      "total": 65
     }
   },
   {
@@ -14904,12 +14904,12 @@
       "images/top100_910/product_top049.webp"
     ],
     "inventory": {
-      "beijing": 407,
+      "beijing": 406,
       "kunshan": 26,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 433
+      "total": 432
     }
   },
   {
@@ -14932,12 +14932,12 @@
       "images/top100_910/product_top016.webp"
     ],
     "inventory": {
-      "beijing": 351,
+      "beijing": 334,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 8,
-      "total": 359
+      "total": 342
     }
   },
   {
@@ -14986,12 +14986,12 @@
       "images/top100_910/product_top005.webp"
     ],
     "inventory": {
-      "beijing": 733,
+      "beijing": 645,
       "kunshan": 875,
       "dongguan": 609,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2217
+      "total": 2129
     }
   },
   {
@@ -15493,10 +15493,10 @@
     "inventory": {
       "beijing": 0,
       "kunshan": 0,
-      "dongguan": 285,
+      "dongguan": 278,
       "chengdu": 17,
       "xiaoku": 5,
-      "total": 307
+      "total": 300
     }
   },
   {
@@ -15674,12 +15674,12 @@
       "75_2.webp"
     ],
     "inventory": {
-      "beijing": 451,
+      "beijing": 421,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 451
+      "total": 421
     }
   },
   {
@@ -15730,12 +15730,12 @@
       "images/top100_910/product_top087.webp"
     ],
     "inventory": {
-      "beijing": 5,
+      "beijing": 4,
       "kunshan": 0,
       "dongguan": 157,
       "chengdu": 0,
       "xiaoku": 1,
-      "total": 163
+      "total": 162
     }
   },
   {
@@ -16137,12 +16137,12 @@
       "7441308657.webp"
     ],
     "inventory": {
-      "beijing": 6855,
+      "beijing": 6849,
       "kunshan": 2191,
       "dongguan": 567,
       "chengdu": 0,
       "xiaoku": 14,
-      "total": 9627
+      "total": 9621
     }
   },
   {
@@ -16619,12 +16619,12 @@
       "7441308688.webp"
     ],
     "inventory": {
-      "beijing": 196,
+      "beijing": 195,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 196
+      "total": 195
     }
   },
   {
@@ -16675,12 +16675,12 @@
       "7441308691.webp"
     ],
     "inventory": {
-      "beijing": 69,
+      "beijing": 68,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 19,
-      "total": 88
+      "total": 87
     }
   },
   {
@@ -18018,12 +18018,12 @@
       "images/top100_910/product_top040.webp"
     ],
     "inventory": {
-      "beijing": 840,
+      "beijing": 839,
       "kunshan": 37,
       "dongguan": 46,
       "chengdu": 0,
       "xiaoku": 1,
-      "total": 924
+      "total": 923
     }
   },
   {
@@ -18074,12 +18074,12 @@
       "7441308879.webp"
     ],
     "inventory": {
-      "beijing": 683,
+      "beijing": 673,
       "kunshan": 7,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 690
+      "total": 680
     }
   },
   {
@@ -20069,12 +20069,12 @@
     "is_new": false,
     "images": [],
     "inventory": {
-      "beijing": 85,
+      "beijing": 84,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 85
+      "total": 84
     }
   },
   {
@@ -20359,12 +20359,12 @@
       "7441309362.webp"
     ],
     "inventory": {
-      "beijing": 597,
-      "kunshan": 766,
+      "beijing": 493,
+      "kunshan": 756,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1363
+      "total": 1249
     }
   },
   {
@@ -20582,12 +20582,12 @@
       "images/top100_910/product_top069.webp"
     ],
     "inventory": {
-      "beijing": 2080,
+      "beijing": 2050,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2080
+      "total": 2050
     }
   },
   {
@@ -20765,11 +20765,11 @@
     "images": [],
     "inventory": {
       "beijing": 0,
-      "kunshan": 1288,
+      "kunshan": 1283,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1288
+      "total": 1283
     }
   },
   {
@@ -21097,12 +21097,12 @@
       "images/top100_910/product_top066.webp"
     ],
     "inventory": {
-      "beijing": 8,
+      "beijing": 3,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 11
+      "total": 6
     }
   },
   {
@@ -21125,12 +21125,12 @@
       "images/top100_910/product_top064.webp"
     ],
     "inventory": {
-      "beijing": 914,
+      "beijing": 913,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 914
+      "total": 913
     }
   },
   {
@@ -22305,12 +22305,12 @@
       "images/top100_910/product_top002.webp"
     ],
     "inventory": {
-      "beijing": 222,
+      "beijing": 220,
       "kunshan": 778,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1000
+      "total": 998
     }
   },
   {
@@ -23416,12 +23416,12 @@
       "15_6.webp"
     ],
     "inventory": {
-      "beijing": 404,
+      "beijing": 362,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 404
+      "total": 362
     }
   },
   {
@@ -23449,12 +23449,12 @@
       "15_6.webp"
     ],
     "inventory": {
-      "beijing": 471,
+      "beijing": 458,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 471
+      "total": 458
     }
   },
   {
@@ -23753,12 +23753,12 @@
       "19_3.webp"
     ],
     "inventory": {
-      "beijing": 978,
-      "kunshan": 874,
+      "beijing": 977,
+      "kunshan": 864,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1852
+      "total": 1841
     }
   },
   {
@@ -23833,12 +23833,12 @@
       "images/top100_910/product_top053.webp"
     ],
     "inventory": {
-      "beijing": 7,
-      "kunshan": 196,
+      "beijing": 4,
+      "kunshan": 186,
       "dongguan": 50,
       "chengdu": 0,
       "xiaoku": 20,
-      "total": 273
+      "total": 260
     }
   },
   {
@@ -23890,11 +23890,11 @@
     ],
     "inventory": {
       "beijing": 0,
-      "kunshan": 464,
+      "kunshan": 456,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 464
+      "total": 456
     }
   },
   {
@@ -23919,9 +23919,9 @@
     "inventory": {
       "beijing": 0,
       "kunshan": 0,
-      "dongguan": 491,
+      "dongguan": 471,
       "chengdu": 960,
-      "xiaoku": 0,
+      "xiaoku": 20,
       "total": 1451
     }
   },
@@ -24080,12 +24080,12 @@
       "95_4.webp"
     ],
     "inventory": {
-      "beijing": 732,
+      "beijing": 730,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 12,
-      "total": 744
+      "total": 742
     }
   },
   {
@@ -24108,12 +24108,12 @@
       "images/top100_910/product_top079.webp"
     ],
     "inventory": {
-      "beijing": 33,
+      "beijing": 32,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 33
+      "total": 32
     }
   },
   {
@@ -24138,12 +24138,12 @@
       "96_4.webp"
     ],
     "inventory": {
-      "beijing": 781,
+      "beijing": 780,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 21,
-      "total": 802
+      "total": 801
     }
   },
   {
@@ -24166,12 +24166,12 @@
       "99_2.webp"
     ],
     "inventory": {
-      "beijing": 1925,
+      "beijing": 1820,
       "kunshan": 930,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2855
+      "total": 2750
     }
   },
   {
@@ -24194,12 +24194,12 @@
       "images/top100_910/product_top098.webp"
     ],
     "inventory": {
-      "beijing": 587,
+      "beijing": 586,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 590
+      "total": 589
     }
   },
   {
@@ -24222,12 +24222,12 @@
       "images/top100_910/product_top020.webp"
     ],
     "inventory": {
-      "beijing": 265,
+      "beijing": 217,
       "kunshan": 243,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 24,
-      "total": 532
+      "total": 484
     }
   },
   {
@@ -24251,12 +24251,12 @@
       "77_3.webp"
     ],
     "inventory": {
-      "beijing": 124,
+      "beijing": 123,
       "kunshan": 25,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 149
+      "total": 148
     }
   },
   {
@@ -24335,12 +24335,12 @@
       "images/top100_910/product_top021.webp"
     ],
     "inventory": {
-      "beijing": 849,
+      "beijing": 848,
       "kunshan": 319,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 15,
-      "total": 1183
+      "total": 1182
     }
   },
   {
@@ -24391,12 +24391,12 @@
       "20_2.webp"
     ],
     "inventory": {
-      "beijing": 94,
+      "beijing": 89,
       "kunshan": 0,
-      "dongguan": 2117,
+      "dongguan": 2108,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2211
+      "total": 2197
     }
   },
   {
@@ -24477,12 +24477,12 @@
       "images/top100_910/product_top065.webp"
     ],
     "inventory": {
-      "beijing": 585,
+      "beijing": 572,
       "kunshan": 550,
       "dongguan": 1510,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 2645
+      "total": 2632
     }
   },
   {
@@ -24507,10 +24507,10 @@
     "inventory": {
       "beijing": 0,
       "kunshan": 0,
-      "dongguan": 649,
+      "dongguan": 648,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 652
+      "total": 651
     }
   },
   {
@@ -24536,12 +24536,12 @@
       "23_5.webp"
     ],
     "inventory": {
-      "beijing": 378,
+      "beijing": 375,
       "kunshan": 0,
       "dongguan": 1892,
       "chengdu": 0,
       "xiaoku": 20,
-      "total": 2290
+      "total": 2287
     }
   },
   {
@@ -24740,12 +24740,12 @@
       "images/top100_910/product_top054.webp"
     ],
     "inventory": {
-      "beijing": 1193,
+      "beijing": 1161,
       "kunshan": 351,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1544
+      "total": 1512
     }
   },
   {
@@ -24912,12 +24912,12 @@
       "images/top100_910/product_top034.webp"
     ],
     "inventory": {
-      "beijing": 3,
-      "kunshan": 99,
+      "beijing": 0,
+      "kunshan": 33,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 105
+      "total": 36
     }
   },
   {
@@ -24998,12 +24998,12 @@
       "images/ppt_910/p910_p012_05ae737d02.png"
     ],
     "inventory": {
-      "beijing": 1371,
+      "beijing": 1321,
       "kunshan": 458,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1829
+      "total": 1779
     }
   },
   {
@@ -25028,12 +25028,12 @@
       "images/ppt_910/p910_p013_e693869e48.png"
     ],
     "inventory": {
-      "beijing": 1428,
+      "beijing": 1419,
       "kunshan": 470,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1898
+      "total": 1889
     }
   },
   {
@@ -25056,10 +25056,10 @@
     "inventory": {
       "beijing": 15,
       "kunshan": 0,
-      "dongguan": 1897,
+      "dongguan": 1878,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1912
+      "total": 1893
     }
   },
   {
@@ -25080,12 +25080,12 @@
     "is_new": true,
     "images": [],
     "inventory": {
-      "beijing": 169,
+      "beijing": 140,
       "kunshan": 0,
       "dongguan": 1073,
       "chengdu": 0,
       "xiaoku": 2,
-      "total": 1244
+      "total": 1215
     }
   },
   {
@@ -25108,12 +25108,12 @@
       "images/top100_910/product_top100.webp"
     ],
     "inventory": {
-      "beijing": 136,
+      "beijing": 135,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 24,
-      "total": 160
+      "total": 159
     }
   },
   {
@@ -25136,12 +25136,12 @@
       "images/top100_910/product_top101.webp"
     ],
     "inventory": {
-      "beijing": 926,
+      "beijing": 925,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 30,
-      "total": 956
+      "total": 955
     }
   },
   {
@@ -25164,12 +25164,12 @@
       "images/top100_910/product_top102.webp"
     ],
     "inventory": {
-      "beijing": 702,
+      "beijing": 701,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 10,
-      "total": 712
+      "total": 711
     }
   },
   {
@@ -25220,12 +25220,12 @@
       "images/top100_910/product_top107.webp"
     ],
     "inventory": {
-      "beijing": 608,
+      "beijing": 594,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 3,
-      "total": 611
+      "total": 597
     }
   },
   {
@@ -25304,12 +25304,12 @@
       "images/top100_910/product_top111.webp"
     ],
     "inventory": {
-      "beijing": 3,
+      "beijing": 0,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 80,
-      "total": 83
+      "total": 80
     }
   },
   {
@@ -25332,12 +25332,12 @@
       "images/top100_910/product_top112.webp"
     ],
     "inventory": {
-      "beijing": 339,
+      "beijing": 338,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 20,
-      "total": 359
+      "total": 358
     }
   },
   {
@@ -25412,12 +25412,12 @@
       "images/top100_910/product_top103.webp"
     ],
     "inventory": {
-      "beijing": 715,
+      "beijing": 714,
       "kunshan": 0,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 30,
-      "total": 745
+      "total": 744
     }
   },
   {
@@ -25524,12 +25524,12 @@
       "images/top100_910/product_bingba_blue.webp"
     ],
     "inventory": {
-      "beijing": 691,
-      "kunshan": 460,
+      "beijing": 546,
+      "kunshan": 442,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1151
+      "total": 988
     }
   },
   {
@@ -25552,12 +25552,12 @@
       "images/top100_910/product_bingba_green.webp"
     ],
     "inventory": {
-      "beijing": 712,
-      "kunshan": 461,
+      "beijing": 617,
+      "kunshan": 451,
       "dongguan": 0,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 1173
+      "total": 1068
     }
   },
   {
@@ -25762,10 +25762,10 @@
     "inventory": {
       "beijing": 0,
       "kunshan": 0,
-      "dongguan": 1955,
+      "dongguan": 1941,
       "chengdu": 0,
       "xiaoku": 4,
-      "total": 1959
+      "total": 1945
     }
   },
   {
@@ -25788,10 +25788,10 @@
     "inventory": {
       "beijing": 0,
       "kunshan": 0,
-      "dongguan": 59,
+      "dongguan": 37,
       "chengdu": 0,
       "xiaoku": 4,
-      "total": 63
+      "total": 41
     }
   },
   {
@@ -25814,10 +25814,10 @@
     "inventory": {
       "beijing": 0,
       "kunshan": 0,
-      "dongguan": 366,
+      "dongguan": 355,
       "chengdu": 0,
       "xiaoku": 0,
-      "total": 366
+      "total": 355
     }
   },
   {
